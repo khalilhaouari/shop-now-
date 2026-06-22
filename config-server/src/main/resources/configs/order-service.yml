@@ -1,0 +1,6 @@
+# Config for order-service loaded from Config Server
+# Note: order-service (.NET) reads appsettings.json directly.
+# This file is kept for documentation/reference purposes.
+order-service:
+  port: 5000
+  database: orderdb
